@@ -46,7 +46,7 @@ const router: Router = Router();
 
 const logger = createLogger('server');
 const MAX_CHANNELS_PER_CATALOG = 50_000;
-const MAX_STREAM_ONLY_CANDIDATES = 2_000;
+const MAX_STREAM_ONLY_CANDIDATES = 4_000;
 const MAX_CATALOG_PAGES = 2_500;
 const MAX_AUTO_MATCH_PAIRS = 5_000_000;
 const PAGE_OVERLAP = 10;
