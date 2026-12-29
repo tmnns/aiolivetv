@@ -544,7 +544,7 @@ export abstract class BaseFormatter {
         subbed:
           stream.parsedFile?.subbed || !!stream.parsedFile?.subtitles?.length,
         dubbed: stream.parsedFile?.dubbed || false,
-        mediaInfoQuality: null,
+        mediaInfoQuality: stream.parsedFile?.mediaInfoQuality ?? null,
         get languages() {
           return languageVariants().sortedValues;
         },
