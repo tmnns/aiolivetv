@@ -114,6 +114,7 @@ export function mergeDeclaredAndProbed(
     visualTags: probed.visualTags?.length ? probed.visualTags : base.visualTags,
     languages: probed.languages?.length ? probed.languages : base.languages,
     subtitles: probed.subtitles?.length ? probed.subtitles : base.subtitles,
+    mediaInfoQuality: 'probe',
   };
 }
 
