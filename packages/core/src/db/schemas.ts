@@ -856,6 +856,7 @@ export const ParsedFileSchema = z.object({
   extension: z.string().optional(),
   seasonPack: z.boolean().optional(),
   hasChapters: z.boolean().optional(),
+  mediaInfoQuality: z.string().nullish(),
 });
 
 export const LiveStreamMetadataSchema = z.object({
