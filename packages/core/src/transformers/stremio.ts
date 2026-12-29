@@ -117,7 +117,7 @@ export class StremioTransformer {
             : undefined,
         videoHash: stream.videoHash,
         videoSize: stream.size,
-        filename: stream.filename,
+        filename: undefined,
       },
       streamData: options?.provideStreamData
         ? {
